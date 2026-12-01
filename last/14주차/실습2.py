@@ -3,7 +3,7 @@ import matplotlib.pyplot as plt
 
 #각 열이 꼭짓점: (-1, 4), (3, 1), (2, 6)
 V = np.array([[-1, 3, 2], [4, 1,6] ])
-A = np.array([[1,0], [0,-1]])
+A = np.array([[1,0], [0,-1]])       #x축 반사행렬
 W = A @ V
 
 print("반사된 꼭짓점:\n", W.T)
